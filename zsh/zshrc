@@ -21,6 +21,9 @@ source "$ZSH/oh-my-zsh.sh"
 # mise: per-project tool versions (mise.toml, .nvmrc, ...)
 eval "$(mise activate zsh)"
 
+# Atuin: synced shell history on Ctrl+R; the up arrow keeps zsh's own history
+eval "$(atuin init zsh --disable-up-arrow)"
+
 source "$DOTFILES/zsh/aliases.zsh"
 [ -f "$HOME/.zshrc.local" ] && source "$HOME/.zshrc.local"
 

@@ -30,6 +30,15 @@ The SSH key lives in 1Password; git uses it for GitHub (all `https://github.com/
 
 Clone this repo over HTTPS the first time; the rewrite applies once `install.sh` has linked the git config.
 
+## Shell history
+
+[Atuin](https://atuin.sh) syncs shell history across machines (Ctrl+R to search). Log in once per machine:
+
+```sh
+atuin login -u nobby.crowe@gmail.com
+atuin sync
+```
+
 ## Update
 
 `update` upgrades Homebrew packages and apps, then Oh My Zsh.

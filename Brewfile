@@ -3,6 +3,7 @@ tap 'ampcode/tap'
 
 # CLI
 brew 'ampcode/tap/ampcode'
+brew 'atuin'
 brew 'bash'
 brew 'btop'
 brew 'coreutils'

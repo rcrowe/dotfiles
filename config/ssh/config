@@ -1,0 +1,9 @@
+# OrbStack: 'orb' SSH host for its Linux machines. Must stay above any Host block.
+Include ~/.orbstack/ssh/config
+
+# Keys live in 1Password (Settings › Developer › Use the SSH Agent)
+Host *
+	# Prefer post-quantum key exchange. macOS's /etc/ssh/crypto.conf moves
+	# ecdh-sha2-nistp256 to the front; this file is read first, so it wins.
+	KexAlgorithms ^mlkem768x25519-sha256,sntrup761x25519-sha512
+	IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"

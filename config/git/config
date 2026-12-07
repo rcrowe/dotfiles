@@ -1,0 +1,18 @@
+[user]
+	email = 282571+rcrowe@users.noreply.github.com
+	name = Rob Crowe
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINlYsV2W2OAdhZAAMpRIPGNX/K+YvXSnzvTPSnD+34ez
+[init]
+	defaultBranch = main
+[url "git@github.com:"]
+	insteadOf = https://github.com/
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[include]
+	path = ~/.gitconfig.local

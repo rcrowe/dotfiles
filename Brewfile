@@ -26,6 +26,7 @@ brew 'zsh-syntax-highlighting'
 
 # Apps
 cask '1password'
+cask 'ampcode/tap/amp@beta'
 cask 'claude-code@latest'
 cask 'discord'
 cask 'google-chrome'
